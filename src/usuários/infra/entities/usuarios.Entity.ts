@@ -9,4 +9,9 @@ export class UsuariosEntity {
     @Column()
     nome!: string;
 
+    @Column()
+    email!: string;
+
+    @Column()
+    senha!: string;
 }

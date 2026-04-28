@@ -1,0 +1,66 @@
+Documento de Estratégia de Testes 
+
+
+Funcionalidade 1:
+
+Para cadastrar um animal, o usuário deve estar autenticado como DOADOR e preencher todos os campos necessários para a criação.
+
+ID: CT-O1
+Funcionalidade: Cadastro de animais
+Pré-condição: Usuário autenticado no sistema
+Entrada: Método POST
+Ação: Usuário clica em "Cadastrar animal"
+Resultado esperado: Animal criado com sucesso no sistema
+Tipo: Unitários 
+
+ID: CT-O2
+Funcionalidade: Cadastro de animais
+Pré-condição: Usuário autenticado no sistema
+Entrada: Método POST
+Ação: Usuário tenta cadastrar animal sem preencher campos obrigatórios
+Resultado esperado: Sistema retorna erro e não cadastra o animal
+Tipo: Unitários
+
+
+Funcionalidade 2:
+
+Para solicitar a adoção de um animal, o usuário deve estar autenticado 
+
+ID: CT-A1
+Funcionalidade: Solicitação de adoção de animal
+Pré-condição: Usuário autenticado e animal disponível para adoção
+Entrada: Método POST
+Ação: Usuário clica em "Solicitar adoção" para um animal
+Resultado esperado: Solicitação registrada com sucesso no sistema
+Tipo: Unitários
+
+ID: CT-A2
+Funcionalidade: Solicitação de adoção de animal
+Pré-condição: Usuário autenticado e animal já está adotado
+Entrada: Método POST
+Ação: Usuário tenta solicitar adoção de um animal já adotado
+Resultado esperado: Sistema retorna erro informando que o animal não está disponível
+Tipo: Unitários
+
+
+Funcionalidade 3:
+
+O usuário pode buscar animais através de filtros.
+
+ID: CT-B1
+Funcionalidade: Busca de animais
+Pré-condição: Existem animais cadastrados no sistema
+Entrada: Campo de busca + nome do animal
+Ação: Usuário digita o nome de um animal existente e realiza a busca
+Resultado esperado: Sistema retorna lista com o(s) animal(is) correspondente(s)
+Tipo: Unitários
+
+ID: CT-B2
+Funcionalidade: Filtro de animais
+Pré-condição: Existem animais cadastrados no sistema
+Entrada: Filtros (espécie, idade, porte)
+Ação: Usuário aplica filtros que não correspondem a nenhum animal
+Resultado esperado: Sistema informa que não há resultados
+Tipo: Unitários
+
+
